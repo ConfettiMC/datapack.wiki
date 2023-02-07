@@ -1,19 +1,13 @@
-[🏠 **Home**](https://github.com/ConfettiMC/datapack/wiki)
+* [🏠 **Home**](https://github.com/ConfettiMC/datapack/wiki)
 
-***
+* [🤝 **Contributing**](https://github.com/ConfettiMC/datapack/wiki/Contributing-to-confetti)
 
-[🤝 **Contributing**](https://github.com/ConfettiMC/datapack/wiki/Contributing-to-confetti)
+* **For users:**
+    * [📁 **Installation**](https://github.com/ConfettiMC/datapack/wiki/Installing-confetti)
+    * [✋ **Permissions**](https://github.com/ConfettiMC/datapack/wiki/Permissions)
+    * [📔 **GameRules**](https://github.com/ConfettiMC/datapack/wiki/GameRules)
+    * [⛔ **Uninstalling**](https://github.com/ConfettiMC/datapack/wiki/Uninstalling-confetti)
 
-***
-
-**For users:**
-* [📁 **Installation**](https://github.com/ConfettiMC/datapack/wiki/Installing-confetti)
-* [✋ **Permissions**](https://github.com/ConfettiMC/datapack/wiki/Permissions)
-* [📔 **GameRules**](https://github.com/ConfettiMC/datapack/wiki/GameRules)
-* [⛔ **Uninstalling**](https://github.com/ConfettiMC/datapack/wiki/Uninstalling-confetti)
-
-***
-
-**API for developers:**
-* [🏷️ **Player Database**](https://github.com/ConfettiMC/datapack/wiki/API-PlayerDB)
-* [📢 **Feedback**](https://github.com/ConfettiMC/datapack/wiki/API-Feedback)
+* **API for developers:**
+    * [🏷️ **Player Database**](https://github.com/ConfettiMC/datapack/wiki/API-PlayerDB)
+    * [📢 **Feedback**](https://github.com/ConfettiMC/datapack/wiki/API-Feedback)
