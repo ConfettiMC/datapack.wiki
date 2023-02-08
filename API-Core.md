@@ -1,4 +1,4 @@
-Core is a part most of the time related to Minecraft core features.
+Core is mostly related to Minecraft-related features.
 
 * [Fetch minecraft version](#fetch-minecraft-version)
 * [Fetch player name](#fetch-player-name)
