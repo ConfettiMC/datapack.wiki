@@ -8,7 +8,3 @@
 * **API for developers:**
     * [🎉 **How to use API**](https://github.com/ConfettiMC/datapack/wiki/API)
     * [🪐 **Core**](https://github.com/ConfettiMC/datapack/wiki/API-Core)
-    * [🏷️ **Player Database**](https://github.com/ConfettiMC/datapack/wiki/API-PlayerDB)
-    * [📢 **Feedback**](https://github.com/ConfettiMC/datapack/wiki/API-Feedback)
-    * [📔 **GameRules**](https://github.com/ConfettiMC/datapack/wiki/API-GameRules)
-    * [✋ **Permissions**](https://github.com/ConfettiMC/datapack/wiki/API-Permissions)
