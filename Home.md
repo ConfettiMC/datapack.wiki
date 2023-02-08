@@ -4,6 +4,7 @@ Confetti is a powerful minecraft data-pack framework, allowing for a blazingly f
 
 # How it works
 
+## Loading process
 When the data-packs are loaded (starting the server, using `/reload` command) Confetti will delay the internal loading process until there's a player online, to ensure several important things:
 * Messages aren't being broadcast to the void, there's a player who can read them;
 * Certain commands require a player online (such as detecting Minecraft version using `DataVersion` NBT Tag).
