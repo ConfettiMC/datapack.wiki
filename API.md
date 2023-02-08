@@ -5,4 +5,4 @@
 
 # The basics
 
-...
+> Use entity with tag `confetti.container` to get the lowest point (-64 or 0 based on the version). **For example**: `/execute at @e[type=marker, tag=confetti.container] run loot insert ~ ~ ~ loot minecraft:chests/ancient_city`
