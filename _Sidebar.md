@@ -8,4 +8,5 @@
 * **API for developers:**
     * [🎉 **How to use API**](https://github.com/ConfettiMC/datapack/wiki/API)
     * [🪐 **Core**](https://github.com/ConfettiMC/datapack/wiki/API-Core)
+    * [✏ **Mixins**](https://github.com/ConfettiMC/datapack/wiki/API-Mixins)
     * [🖥 **Database**](https://github.com/ConfettiMC/datapack/wiki/API-Database)
